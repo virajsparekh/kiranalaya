@@ -1,0 +1,13 @@
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#c9a84c;--gold-light:#e4cc7a;--gold-dark:#9e7e2e;
+  --bg:#070709;--bg2:#0d0d12;--card:#111118;--card2:#16161f;
+  --t1:#f0ede6;--t2:#9a978f;--t3:#5a5850;
+  --border:rgba(201,168,76,0.12);--border2:rgba(201,168,76,0.3);
+  --fd:'Playfair Display',Georgia,serif;
+  --fb:'Inter',-apple-system,sans-serif;
+  --fe:'Cormorant Garamond',Georgia,serif;
+}
+html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--gold-dark) var(--bg)}
+body{font-family:var(--fb);background:var(--bg);color:var(--t1);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiranalaya Global Impex Pvt. Ltd. | Premium Export House</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/why.css">
+<link rel="stylesheet" href="css/products.css">
+<link rel="stylesheet" href="css/globe.css">
+<link rel="stylesheet" href="css/testimonials.css">
+<link rel="stylesheet" href="css/certifications.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProg"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-logo">Kiranalaya</div>
+  <div class="loader-sub">Global Impex Pvt. Ltd.</div>
+  <div class="loader-line"></div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="navbar">
+  <a href="#home" class="nav-brand">
+    <div class="nav-brand-icon">K</div>
+    <div class="nav-brand-text">Kiranalaya<span>Global Impex Pvt. Ltd.</span></div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#global">Global Reach</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact" class="nav-cta">Get In Touch</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <p class="hero-label">Est. India — Exporting Excellence Worldwide</p>
+    <h1 class="hero-title">Where Tradition Meets<br><em>Global Commerce</em></h1>
+    <div class="hero-divider"></div>
+    <p class="hero-subtitle">A premier Indian export house delivering the finest spices, textiles, agricultural produce, and industrial goods to discerning partners across the globe.</p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn-primary">Explore Our Portfolio <span>→</span></a>
+      <a href="#contact" class="btn-secondary">Partner With Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section-padding bg-dark" id="about">
+  <div class="about-grid">
+    <div class="about-visual anim-left">
+      <div class="about-visual-inner">
+        <div class="about-visual-year">K</div>
+        <div class="about-visual-text">Kiranalaya Global Impex</div>
+      </div>
+    </div>
+    <div>
+      <p class="section-label anim-up">Our Story</p>
+      <h2 class="section-title anim-up">Bridging India's Richness With the World</h2>
+      <div class="gold-line anim-up"></div>
+      <p class="section-desc anim-up">Kiranalaya Global Impex Pvt. Ltd. stands as a beacon of premium Indian exports. Rooted in deep expertise and an unwavering commitment to quality, we curate and deliver India's finest products — from aromatic spices and handcrafted textiles to robust agricultural produce and precision industrial goods.</p>
+      <br>
+      <p class="section-desc anim-up">Our meticulous sourcing network spans the length and breadth of India, ensuring every product we export meets the highest international standards of quality, compliance, and reliability.</p>
+      <div class="about-stats">
+        <div class="stat anim-up"><div class="stat-number" data-count="25" data-suffix="+">0</div><div class="stat-label">Countries Served</div></div>
+        <div class="stat anim-up"><div class="stat-number" data-count="500" data-suffix="+">0</div><div class="stat-label">Products Exported</div></div>
+        <div class="stat anim-up"><div class="stat-number" data-count="100" data-suffix="%">0</div><div class="stat-label">Quality Assured</div></div>
+        <div class="stat anim-up"><div class="stat-number" data-count="50" data-suffix="+">0</div><div class="stat-label">Trade Partners</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="section-padding" id="why">
+  <div style="text-align:center;max-width:700px;margin:0 auto">
+    <p class="section-label anim-up">Why Partner With Us</p>
+    <h2 class="section-title anim-up">The Kiranalaya Distinction</h2>
+    <div class="gold-line anim-up" style="margin:1.5rem auto"></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-item"><div class="why-number">01</div><h3 class="why-title">Uncompromising Quality</h3><p class="why-text">Every shipment undergoes rigorous multi-stage quality checks. From raw material sourcing to final packaging, excellence is non-negotiable.</p></div>
+    <div class="why-item"><div class="why-number">02</div><h3 class="why-title">Global Compliance</h3><p class="why-text">Full adherence to international trade regulations, food safety standards, and export documentation — seamless clearance, every time.</p></div>
+    <div class="why-item"><div class="why-number">03</div><h3 class="why-title">Transparent Pricing</h3><p class="why-text">Competitive, honest pricing backed by direct sourcing relationships. No intermediaries, no hidden costs — just pure value.</p></div>
+    <div class="why-item"><div class="why-number">04</div><h3 class="why-title">Reliable Logistics</h3><p class="why-text">Established partnerships with premier shipping and freight providers ensuring timely delivery across continents.</p></div>
+    <div class="why-item"><div class="why-number">05</div><h3 class="why-title">Custom Solutions</h3><p class="why-text">Tailored packaging, private labeling, and bespoke product configurations to meet your specific market requirements.</p></div>
+    <div class="why-item"><div class="why-number">06</div><h3 class="why-title">Dedicated Support</h3><p class="why-text">A committed account manager for every partner. Real-time shipment tracking and 24/7 communication channels.</p></div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="section-padding bg-dark" id="products">
+  <div class="products-header">
+    <p class="section-label anim-up">Our Portfolio</p>
+    <h2 class="section-title anim-up">Curated for the World</h2>
+    <div class="gold-line anim-up" style="margin:1.5rem auto"></div>
+    <p class="section-desc anim-up">Discover our meticulously sourced range of premium Indian exports, selected to meet the exacting standards of global markets.</p>
+  </div>
+  <div class="product-categories anim-up">
+    <button class="cat-btn active" onclick="filterProducts('all',this)">All</button>
+    <button class="cat-btn" onclick="filterProducts('spices',this)">Spices & Foods</button>
+    <button class="cat-btn" onclick="filterProducts('textiles',this)">Textiles</button>
+    <button class="cat-btn" onclick="filterProducts('agri',this)">Agriculture</button>
+    <button class="cat-btn" onclick="filterProducts('industrial',this)">Industrial</button>
+  </div>
+  <div class="products-grid" id="productsGrid">
+    <div class="product-card" data-category="spices"><div class="product-icon">🌿</div><h3 class="product-name">Premium Spices</h3><p class="product-desc">Turmeric, cumin, coriander, cardamom, black pepper, and chili powders — sourced directly from India's finest growing regions.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="spices"><div class="product-icon">🍚</div><h3 class="product-name">Basmati & Non-Basmati Rice</h3><p class="product-desc">Long-grain aromatic Basmati and versatile non-Basmati varieties, mill-fresh and export-grade packed.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="spices"><div class="product-icon">🫘</div><h3 class="product-name">Pulses & Lentils</h3><p class="product-desc">Chickpeas, red lentils, mung beans, and specialty pulses — cleaned, sorted, and packed to international standards.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="textiles"><div class="product-icon">🧵</div><h3 class="product-name">Handloom Textiles</h3><p class="product-desc">Exquisite handwoven fabrics from master artisans — silks, cottons, and blended textiles for fashion and home décor.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="textiles"><div class="product-icon">👔</div><h3 class="product-name">Ready-Made Garments</h3><p class="product-desc">Men's, women's, and children's apparel — private label ready, with full customization for your brand.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="agri"><div class="product-icon">🌾</div><h3 class="product-name">Grains & Cereals</h3><p class="product-desc">Wheat, millet, sorghum, and specialty grains — sourced from India's agricultural heartland with full traceability.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="agri"><div class="product-icon">🥭</div><h3 class="product-name">Fresh & Processed Fruits</h3><p class="product-desc">Alphonso mangoes, pomegranates, bananas, and dehydrated fruit products — cold-chain managed for freshness.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="industrial"><div class="product-icon">⚙️</div><h3 class="product-name">Industrial Chemicals</h3><p class="product-desc">Specialty chemicals, dyes, and intermediates — manufactured to exacting specifications with full MSDS documentation.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+    <div class="product-card" data-category="industrial"><div class="product-icon">🔧</div><h3 class="product-name">Machinery & Equipment</h3><p class="product-desc">Precision engineering products, hand tools, and industrial machinery — manufactured to ISO standards.</p><a href="#contact" class="product-link">Inquire Now →</a></div>
+  </div>
+</section>
+
+<!-- ===== GLOBAL REACH — 3D GLOBE ===== -->
+<section class="section-padding globe-section" id="global">
+  <p class="section-label anim-up">Our Global Presence</p>
+  <h2 class="section-title anim-up">Exporting Across Continents</h2>
+  <div class="gold-line anim-up" style="margin:1.5rem auto"></div>
+  <p class="section-desc anim-up" style="margin:0 auto 1rem">From the vibrant markets of the Middle East to the discerning consumers of Europe and beyond — Kiranalaya's golden trade routes span the globe.</p>
+
+  <div class="globe-canvas-wrap">
+    <div class="globe-glow"></div>
+    <canvas id="globeCanvas"></canvas>
+  </div>
+
+  <div class="globe-legend anim-up">
+    <div class="globe-legend-item"><div class="globe-legend-dot legend-india"></div> India (Origin)</div>
+    <div class="globe-legend-item"><div class="globe-legend-dot legend-dest"></div> Export Destinations</div>
+    <div class="globe-legend-item"><div class="legend-route"></div> Trade Routes</div>
+  </div>
+
+  <div class="globe-stats" style="margin-top:3rem">
+    <div class="anim-up"><div class="globe-stat-num" data-count="25" data-suffix="">0</div><div class="globe-stat-label">Countries</div></div>
+    <div class="anim-up"><div class="globe-stat-num" data-count="6" data-suffix="">0</div><div class="globe-stat-label">Continents</div></div>
+    <div class="anim-up"><div class="globe-stat-num" data-count="10000" data-suffix="">0</div><div class="globe-stat-label">Shipments Delivered</div></div>
+  </div>
+
+  <div class="globe-regions" style="margin-top:2.5rem">
+    <div class="globe-region">Middle East</div>
+    <div class="globe-region">Europe</div>
+    <div class="globe-region">Southeast Asia</div>
+    <div class="globe-region">Africa</div>
+    <div class="globe-region">North America</div>
+    <div class="globe-region">Oceania</div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section-padding bg-dark" id="testimonials" style="text-align:center">
+  <p class="section-label anim-up">Testimonials</p>
+  <h2 class="section-title anim-up">Trusted by Partners Worldwide</h2>
+  <div class="gold-line anim-up" style="margin:1.5rem auto"></div>
+  <div class="testimonials-wrapper">
+    <div class="testimonial" id="testimonialCard">
+      <div class="testimonial-quote-mark">"</div>
+      <p class="testimonial-quote" id="tQuote">The quality and consistency of products from Kiranalaya is unmatched. They have been our most reliable supplier for over three years.</p>
+      <p class="testimonial-author" id="tAuthor">Ahmad Al-Rashid</p>
+      <p class="testimonial-role" id="tRole">Procurement Director — Gulf Foods Trading, UAE</p>
+    </div>
+    <div class="testimonial-dots">
+      <button class="t-dot active" onclick="showTestimonial(0)"></button>
+      <button class="t-dot" onclick="showTestimonial(1)"></button>
+      <button class="t-dot" onclick="showTestimonial(2)"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section class="section-padding" id="certifications" style="text-align:center">
+  <p class="section-label anim-up">Quality Assurance</p>
+  <h2 class="section-title anim-up">Certified Excellence</h2>
+  <div class="gold-line anim-up" style="margin:1.5rem auto"></div>
+  <p class="section-desc anim-up" style="margin:0 auto">Our operations and products are certified to the highest international standards, giving our partners complete confidence.</p>
+  <div class="cert-row">
+    <div class="cert-item"><div class="cert-badge">ISO<br>9001</div><div class="cert-name">Quality Management</div></div>
+    <div class="cert-item"><div class="cert-badge">ISO<br>22000</div><div class="cert-name">Food Safety</div></div>
+    <div class="cert-item"><div class="cert-badge">FSSAI</div><div class="cert-name">Food Standards</div></div>
+    <div class="cert-item"><div class="cert-badge">APEDA</div><div class="cert-name">Export Registered</div></div>
+    <div class="cert-item"><div class="cert-badge">GMP</div><div class="cert-name">Good Manufacturing</div></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section-padding bg-dark" id="contact">
+  <div class="contact-grid">
+    <div class="contact-left">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Let's Build Something<br>Extraordinary Together</h2>
+      <div class="gold-line"></div>
+      <p class="section-desc" style="margin-bottom:3rem">Whether you're seeking a reliable export partner or exploring new product lines, we'd love to hear from you.</p>
+      <div>
+        <div class="contact-info-item"><div class="contact-icon">✉</div><div><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:info@kiranalaya.com">info@kiranalaya.com</a></div></div></div>
+        <div class="contact-info-item"><div class="contact-icon">☎</div><div><div class="contact-label">Phone</div><div class="contact-value"><a href="tel:+919876543210">+91 98765 43210</a></div></div></div>
+        <div class="contact-info-item"><div class="contact-icon">◎</div><div><div class="contact-label">Registered Office</div><div class="contact-value">Kiranalaya Global Impex Pvt. Ltd.<br>India</div></div></div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group"><label>Full Name</label><input type="text" placeholder="John Carter" required></div>
+          <div class="form-group"><label>Company</label><input type="text" placeholder="Your Company Ltd."></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="john@company.com" required></div>
+          <div class="form-group"><label>Phone</label><input type="tel" placeholder="+1 234 567 8900"></div>
+        </div>
+        <div class="form-group"><label>Product Interest</label><select required><option value="" disabled selected>Select a category</option><option>Spices & Food Products</option><option>Textiles & Garments</option><option>Agricultural Products</option><option>Industrial & Chemicals</option><option>Multiple Categories</option></select></div>
+        <div class="form-group"><label>Your Message</label><textarea placeholder="Tell us about your requirements, target markets, and quantities..."></textarea></div>
+        <button type="submit" class="form-submit">Send Inquiry →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="anim-up"><div class="footer-brand">Kiranalaya Global Impex</div><p class="footer-brand-desc">A premier Indian export house committed to delivering quality, integrity, and excellence to global markets.</p></div>
+    <div class="anim-up"><div class="footer-title">Navigate</div><ul class="footer-links"><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#global">Global Reach</a></li></ul></div>
+    <div class="anim-up"><div class="footer-title">Products</div><ul class="footer-links"><li><a href="#products">Spices & Foods</a></li><li><a href="#products">Textiles</a></li><li><a href="#products">Agriculture</a></li><li><a href="#products">Industrial</a></li></ul></div>
+    <div class="anim-up"><div class="footer-title">Connect</div><ul class="footer-links"><li><a href="mailto:info@kiranalaya.com">info@kiranalaya.com</a></li><li><a href="tel:+919876543210">+91 98765 43210</a></li><li><a href="#contact">Send Inquiry</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">&copy; 2026 Kiranalaya Global Impex Pvt. Ltd. All rights reserved.</p>
+    <div class="footer-social"><a href="#" title="LinkedIn">in</a><a href="#" title="Twitter">𝕏</a><a href="#" title="Instagram">ig</a></div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- Scripts (order matters) -->
+<script src="js/loader.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/products.js"></script>
+<script src="js/testimonials.js"></script>
+<script src="js/form.js"></script>
+<script src="js/globe.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* ========== 3D GLOBE SECTION ========== */
+.globe-section{position:relative;overflow:hidden;text-align:center}
+.globe-canvas-wrap{position:relative;max-width:700px;margin:3rem auto 0}
+#globeCanvas{width:100%;height:500px;display:block}
+.globe-glow{position:absolute;top:50%;left:50%;width:400px;height:400px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(201,168,76,0.12) 0%,rgba(201,168,76,0.04) 40%,transparent 70%);pointer-events:none;animation:globePulse 4s ease-in-out infinite}
+@keyframes globePulse{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}}
+.globe-stats{display:flex;justify-content:center;gap:5rem;flex-wrap:wrap;margin-top:2rem}
+.globe-stat-num{font-family:var(--fd);font-size:3.5rem;color:var(--gold);font-weight:400;line-height:1}
+.globe-stat-label{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--t3);margin-top:.75rem;text-align:center}
+.globe-regions{display:flex;justify-content:center;gap:1.5rem;margin-top:3rem;flex-wrap:wrap}
+.globe-region{padding:.5rem 1.5rem;border:1px solid var(--border);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--t2);transition:all .4s cubic-bezier(.22,1,.36,1)}
+.globe-region:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px);box-shadow:0 8px 24px rgba(201,168,76,0.1)}
+.globe-legend{display:flex;align-items:center;justify-content:center;gap:2rem;margin-top:2.5rem;flex-wrap:wrap}
+.globe-legend-item{display:flex;align-items:center;gap:.5rem;font-size:.7rem;color:var(--t3);letter-spacing:.1em}
+.globe-legend-dot{width:8px;height:8px;border-radius:50%}
+.legend-india{background:var(--gold);box-shadow:0 0 8px var(--gold)}
+.legend-dest{background:var(--gold);opacity:.5}
+.legend-route{width:20px;height:1px;background:var(--gold);opacity:.4}

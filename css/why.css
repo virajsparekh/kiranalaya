@@ -1,0 +1,10 @@
+/* WHY US */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:1300px;margin:4rem auto 0;width:100%}
+.why-item{padding:3rem;border:1px solid var(--border);margin:-.5px;transition:all .5s cubic-bezier(.22,1,.36,1);position:relative;overflow:hidden;min-height:280px}
+.why-item::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--gold);transition:width .6s cubic-bezier(.22,1,.36,1)}
+.why-item:hover{background:var(--card);z-index:2;transform:translateY(-4px)}
+.why-item:hover::after{width:100%}
+.why-number{font-family:var(--fd);font-size:3rem;color:var(--gold);opacity:.2;font-weight:700;margin-bottom:1rem;transition:opacity .4s}
+.why-item:hover .why-number{opacity:.5}
+.why-title{font-family:var(--fd);font-size:1.15rem;margin-bottom:1rem;font-weight:500}
+.why-text{font-size:.88rem;color:var(--t2);line-height:1.7}

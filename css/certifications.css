@@ -1,0 +1,9 @@
+/* CERTIFICATIONS */
+.cert-row{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:4rem;max-width:1000px;margin-left:auto;margin-right:auto}
+.cert-item{display:flex;flex-direction:column;align-items:center;gap:1rem;padding:2rem;width:160px;text-align:center;transition:all .5s cubic-bezier(.22,1,.36,1)}
+.cert-item:hover{transform:translateY(-8px)}
+.cert-badge{width:72px;height:72px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:.75rem;color:var(--gold);font-weight:600;text-align:center;line-height:1.2;position:relative;transition:all .5s}
+.cert-badge::after{content:'';position:absolute;inset:-6px;border:1px solid rgba(201,168,76,0.15);border-radius:50%;opacity:0;transition:all .5s;transform:scale(.8)}
+.cert-item:hover .cert-badge::after{opacity:1;transform:scale(1)}
+.cert-item:hover .cert-badge{box-shadow:0 0 30px rgba(201,168,76,0.15)}
+.cert-name{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--t2)}
